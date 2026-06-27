@@ -208,4 +208,4 @@ A través de este ejemplo se puede observar cómo la **herencia**, la **encapsul
 
 ## 👨‍💻 Autor
 
-**DevoxLink**
+**DevOsLink**
