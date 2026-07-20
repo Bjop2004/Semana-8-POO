@@ -1,11 +1,8 @@
-from dataclasses import dataclass
-
-@dataclass
 class Cliente:
-    id_cliente: int
-    nombre: str
-    correo: str
+    def __init__(self, identificacion: str, nombre: str, correo: str):
+        self.identificacion = identificacion
+        self.nombre = nombre
+        self.correo = correo
 
-    # Método común para evidenciar polimorfismo
-    def mostrar_informacion(self):
-        return f"Cliente {self.id_cliente}: {self.nombre} ({self.correo})"
+    def mostrar_informacion(self) -> str:
+        return f"Cliente {self.identificacion}: {self.nombre} ({self.correo})"

@@ -1,57 +1,28 @@
-# 📌 Sistema de Gestión de Restaurante (POO)
+# 📌 Sistema de Gestión de Restaurante (POO) – Semana 8
 
 ## 👤 Autor
 Brandon Ortiz – Universidad Estatal Amazónica (UEA)
 
 ## 📖 Descripción
-Proyecto de la **Semana 7** de Programación Orientada a Objetos.  
-Implementa un sistema modular de gestión de restaurante en Python, aplicando:
+Proyecto correspondiente a la **Semana 8** de la asignatura **Programación Orientada a Objetos (POO)**.  
+El objetivo es mejorar el sistema `restaurante_app` aplicando los principios **SOLID**:
 
-- Constructores (`__init__`)
-- Encapsulación con `@property` y `@setter`
-- Uso de `@dataclass`
-- Polimorfismo mediante el método `mostrar_informacion()`
-- Arquitectura modular por capas
-- Menú interactivo en consola para registrar, listar y buscar productos y clientes
+- **SRP (Responsabilidad Única):** cada clase cumple una función específica.  
+- **OCP (Abierto/Cerrado):** el sistema se amplía con nuevas clases (ej. Bebida) sin modificar la lógica general.  
+- **LSP (Sustitución de Liskov):** una Bebida puede usarse como Producto sin alterar el comportamiento esperado.
+
+El sistema permite registrar y listar productos, bebidas y clientes mediante un menú interactivo en consola.
 
 ---
 
 ## 📂 Estructura del proyecto
-SEMANA 7/  
-└── Tarea-Semana-6-POO/  
-  └── restaurante_app/  
-    ├── modelos/  
-    │   ├── __init__.py  
-    │   ├── cliente.py   ←  @dataclass y polimorfismo   
-    │   └── producto.py    ← @property y @setter
-    ├── servicios/  
-    │   ├── __init__.py  
-    │   └── restaurante.py ← Clase de servicio  
-    ├── main.py            ← Menú interactivo  
-    └── README.md  
-
----
-
-## 📜 Menú interactivo
-El archivo `main.py` presenta el siguiente menú:
-
-SISTEMA DE RESTAURANTE
-========================================
-
-1. Registrar producto
-
-2. Listar productos
-
-3. Buscar producto
-
-4. Registrar cliente
-
-5. Listar clientes
-
-6. Buscar cliente
-
-7. Salir
-
-Cada opción permite ingresar datos por consola, crear objetos y gestionarlos en el sistema.
-
----
+restaurante_app/
+├── modelos/
+│   ├── init.py
+│   ├── bebida.py      ← Clase hija de Producto
+│   ├── cliente.py        ← Clase Cliente
+│   └── producto.py       ← Clase base Producto
+├── servicios/
+│   ├── init.py
+│   └── restaurante.py   ← Servicio principal
+└── main.py              ← Menú interactivo
